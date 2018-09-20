@@ -1,29 +1,3 @@
->
-> Allgemeine Informationen, Tipps und Hinweise zu [KIMB-Notes](https://github.com/kimbtech/KIMB-Notes/).
->
-
-- **[[Workflow|Workflow]]**
-    - [[Login|Workflow#login]]
-        - *[[Authentifikationslink|Workflow#authentifikationslinks]]*
-    - [[Notizliste|Workflow#notizliste]]
-    - [[Notiz erstellen|Workflow#notiz-erstellen]]
-        - *[[Markdown|Workflow#markdown]]*
-        - *[[Verlauf|Workflow#verlauf]]*
-        - *[[Freigabe|Workflow#freigabe]]*
-    - [[Offline Modus|Workflow#offline-modus]]
-- **[[Serveradministration|Serveradministration]]**
-    - [[Installation|Serveradministration#installation]]
-        - *[[Eigene Builds und Entwicklung|Serveradministration#eigene-builds-und-entwicklung]]*
-    - [[User verwalten|Serveradministration#user-verwalten]]
-    - [[Updates|Serveradministration#updates]]
-    - [[Manuelle Änderungen an der Datenstruktur|Serveradministration#manuelle-%C3%84nderungen-an-der-datenstruktur]]
-- **[[Desktop-Application|Desktop-Application]]**
-    - [[Andere-Betriebssysteme|Desktop-Application#andere-betriebssysteme]]
-- **[[Programmstruktur|Programmstruktur]]**
-    - [[Server API|Programmstruktur#server-api]]
-        - *[[Anfragen|Server-API-–-Anfragen]]*
-    - [[WebApp|Programmstruktur#webapp]]
-    - [[Desktop-Application|Programmstruktur#desktop-application]]
-
-
-
+> This is the old wiki, the new can be found under  
+> > **https://github.com/KIMB-technologies/KIMB-Notes/wiki/**
+> 
